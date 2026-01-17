@@ -1,0 +1,18 @@
+Receptor
+pro.pdb
+
+RMSD
+1.0
+
+Binding pocket
+-26.854 -8.104
+-8.093 10.739
+-2.066 20.229
+
+Number of binding poses
+20
+
+Ligands list
+ligands
+
+END
