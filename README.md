@@ -1,4 +1,5 @@
 # XMolRL
+[![DOI](https://zenodo.org/badge/1136140387.svg)](https://doi.org/10.5281/zenodo.19607679)
 ## Introduction
 We present XMolRL, a reinforcement learning framework designed to bridge phenotypic and target-driven drug-like molecule generation. The following is a detailed introduction to the model:
 
